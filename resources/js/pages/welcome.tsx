@@ -38,15 +38,10 @@ export default function Welcome({ laravelVersion }: { laravelVersion: string }) 
         <div className="mt-6 flex gap-x-2">
           <Link
             className={buttonStyles({ size: "lg", isCircle: true })}
-            href='https://design.intentui.com'
+            href="https://design.intentui.com"
             target="_blank"
           >
-            <Avatar
-              src={intentui}
-              className="outline-hidden"
-              isSquare
-              size="xs"
-            />
+            <Avatar src={intentui} className="outline-hidden" isSquare size="xs" />
             Design.
           </Link>
           <Link
